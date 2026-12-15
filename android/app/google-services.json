@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "213569442704",
+    "project_id": "smartexpense-9d0d4",
+    "storage_bucket": "smartexpense-9d0d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213569442704:android:4a119031305c2aa9615915",
+        "android_client_info": {
+          "package_name": "com.example.pennywise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnhh-3q_Q-hRX91U6DY4KAHINy5JxnmHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213569442704:android:d4235f1ed3fdb5e5615915",
+        "android_client_info": {
+          "package_name": "com.expense.smart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnhh-3q_Q-hRX91U6DY4KAHINy5JxnmHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
